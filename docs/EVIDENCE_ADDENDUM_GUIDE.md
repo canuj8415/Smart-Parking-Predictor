@@ -1,6 +1,6 @@
 # Dated evidence addendum
 
-The seven-page PDF at `output/pdf/smart_parking_evidence_addendum_20261027.pdf` supplements the earlier twelve-page technical report. It does not replace its editable LaTeX source or establish university compliance. It freezes input evidence at 27 October 2026, 00:50 IST (26 October, 19:20 UTC). The report's 87-trial snapshot excludes its subsequent artifact QA; the continuation ledger advances to 88.
+The seven-page PDF at `archive/superseded/reports/output_pdf/smart_parking_evidence_addendum_20261027.pdf` supplements the earlier twelve-page technical report. It does not replace its editable LaTeX source or establish university compliance. It freezes input evidence at 27 October 2026, 00:50 IST (26 October, 19:20 UTC). The report's 87-trial snapshot excludes its subsequent artifact QA; the continuation ledger advances to 88.
 
 The pages cover current software versus scientific claims; conditional regions and rejected occupancy promotion; partial-label traffic mask comparisons; separate Birmingham final and Singapore development/prospective cohorts; six previously provisional data groups; software acceptance and remaining work; and the evidence index. The six groups are now three development-exposed dates and three consumed final dates. This is not a claim that no new data can ever be acquired.
 

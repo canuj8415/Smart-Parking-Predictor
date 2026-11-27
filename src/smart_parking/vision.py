@@ -122,3 +122,43 @@ def render_overlay(image,layout,result,masks=None):
         draw.rectangle(d['box'],outline='#66b5ff',width=2)
         draw.text((d['box'][0],max(0,d['box'][1]-14)),f"{d['label']} {d['score']:.2f}",fill='white',stroke_width=2,stroke_fill='black')
     return canvas
+
+def tile_starts(length,tile,stride):
+    """Tile origins along one axis; the last tile is pushed back to touch the far edge."""
+    if length<=tile:return [0]
+    starts=list(range(0,length-tile,stride))
+    return starts+[length-tile]
+
+def merge_tile_detections(boxes,scores,labels,iou=.4):
+    """Class-agnostic NMS over boxes already mapped to full-image coordinates; returns kept indices."""
+    from torchvision.ops import nms
+    if not len(boxes):return []
+    return nms(torch.as_tensor(boxes,dtype=torch.float32),torch.as_tensor(scores,dtype=torch.float32),iou).tolist()
+
+@torch.inference_mode()
+def analyze_tiled(engine,image,tile=160,overlap=.25,confidence=.3,progress=None,cancel=None):
+    """Detector-only pass on overlapping upscaled tiles so small/far (e.g. drone-view) vehicles are found.
+
+    Detection counts on such images are a lower bound; no accuracy has been measured for them.
+    """
+    if not 0<confidence<1 or not 0<=overlap<1 or tile<16:raise ValueError('Invalid tiling settings')
+    image=image.convert('RGB');stride=max(1,int(tile*(1-overlap)))
+    plan=[(x,y) for y in tile_starts(image.height,tile,stride) for x in tile_starts(image.width,tile,stride)]
+    start=time.perf_counter();boxes=[];scores=[];labels=[]
+    for n,(x,y) in enumerate(plan):
+        if cancel and cancel():break
+        crop=image.crop((x,y,min(image.width,x+tile),min(image.height,y+tile)))
+        prediction=engine.model([TF.to_tensor(crop)])[0]
+        for box,label,score in zip(prediction['boxes'],prediction['labels'],prediction['scores']):
+            if int(label) in VEHICLES and float(score)>=confidence:
+                x0,y0,x1,y1=[float(v) for v in box];boxes.append([x0+x,y0+y,x1+x,y1+y]);scores.append(float(score));labels.append(int(label))
+        if progress:progress(n+1,len(plan))
+    keep=merge_tile_detections(boxes,scores,labels)
+    detections=[dict(id=i,label=VEHICLES[labels[k]],score=scores[k],box=boxes[k],has_instance_mask=False) for i,k in enumerate(keep)]
+    result=dict(model=engine.model_name+' (tiled)',weight_sha256=getattr(engine,'weight_sha256',None),pretrained=True,
+        input_image=image_identity(image),layout_identity=None,detections=detections,slots=[],counts=None,occupancy_evaluated=False,
+        method=dict(tile=tile,overlap=overlap,tiles=len(plan),nms_iou=.4),confidence_threshold=confidence,
+        latency_seconds=time.perf_counter()-start,recorded_at=datetime.now(timezone.utc).isoformat(),
+        limitations=['Vehicle count is a lower bound; accuracy on top-down images has not been measured',
+                     'COCO detector was trained on street-level views','No layout means no occupancy counts'])
+    return result,render_overlay(image,None,result)

@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT / 'src'))
 from smart_parking.live import parse_feed
 
 E = ROOT / 'experiments/evidence/HEARTBEAT-20261025T161532Z'
-P = ROOT / 'reports/technical_report_v003'
+P = ROOT / 'archive/superseded/reports/technical_report_v003'
 
 
 def read(path):
@@ -36,7 +36,7 @@ def main():
     assert state['scheduled_wakeups_completed'] == 21
     assert state['completed_recorded_runs_since_schedule'] == len(set(state['completed_run_ids'])) == 34
     assert not state['active_training_jobs'] and not state['active_validation_jobs']
-    assert sha('output/pdf/smart_parking_technical_report_v003.pdf') == checks['pdf_sha256']
+    assert sha('archive/superseded/reports/output_pdf/smart_parking_technical_report_v003.pdf') == checks['pdf_sha256']
     assert checks['pages'] == 12 and checks['input_records_verified'] == 15
     compile_result = {
         'checked_at': now, 'path': str(P), 'main_tex_sha256': build['main_tex_sha256'],
@@ -47,9 +47,9 @@ def main():
         'standalone_pdf_engine': 'ReportLab',
     }
     write(E.relative_to(ROOT) / 'updated_latex_compile.json', compile_result)
-    pointer = dict(path='output/pdf/smart_parking_technical_report_v003.pdf',
+    pointer = dict(path='archive/superseded/reports/output_pdf/smart_parking_technical_report_v003.pdf',
                    sha256=checks['pdf_sha256'], pages=12, snapshot_as_of=build['as_of'],
-                   source_project='reports/technical_report_v003',
+                   source_project='archive/superseded/reports/technical_report_v003',
                    main_tex_sha256=checks['main_tex_sha256'], content_sha256=checks['content_sha256'],
                    standalone_pdf_engine='ReportLab', latex_counterpart_compile_status='success',
                    guide='docs/TECHNICAL_REPORT_GUIDE.md',

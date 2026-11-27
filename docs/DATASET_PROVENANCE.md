@@ -146,7 +146,7 @@ The frozen issuer saved its first real batch: 1,110 forecasts issued 12:09:52.40
 
 ## 26 October 2026 / UVG development qualification
 
-SRC-DS-019 UVG-VCM HighwayView official MP4/v1.0JSON/masksZIP acquired unchanged withURL/UTC/ETag/SHA receipts,total47,670,094bytes. SRC-DOC-021 publisherHTML and HEAD-onlymetadata retained. EntireHighwayDrive reservedbeforebodyacquisition;no finalbodyopened. CC BY4.0publisherdeclaration;attribution and unknowncapture/pretraining/exhaustiveness limits in UVG_DEVELOPMENT_GUIDE.md.
+SRC-DS-019 UVG-VCM HighwayView official MP4/v1.0JSON/masksZIP acquired unchanged withURL/UTC/ETag/SHA receipts,total47,670,094bytes. SRC-DOC-021 publisherHTML and HEAD-onlymetadata retained. EntireHighwayDrive reservedbeforebodyacquisition;no finalbodyopened. CC BY4.0publisherdeclaration;attribution and unknowncapture/pretraining/exhaustiveness limits in history/UVG_DEVELOPMENT_GUIDE.md.
 
 ## 26 October 2026 / real traffic development evidence
 

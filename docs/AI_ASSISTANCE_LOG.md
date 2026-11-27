@@ -315,7 +315,7 @@ university sources block official compliance only; no whole-project completion.
 ## 25 October 2026 / current technical report and successful LaTeX compilation
 
 A current 12-page technical report v003 is saved at
-output/pdf/smart_parking_technical_report_v003.pdf. It explains the Python/Jupyter
+archive/superseded/reports/output_pdf/smart_parking_technical_report_v003.pdf. It explains the Python/Jupyter
 product, methods, real-data inventory, original and later measured results,
 failed studies, qualified claims, convolution lessons, reproducibility and
 remaining acceptance work. Source IDs, licensing limits and local data/CSV/raw
@@ -681,3 +681,6 @@ Metadata-onlyauditreconcilesallsixearlierprovisionalPKLotgroups:3development-exp
 
 
 16Nov2026 (Claude, Anthropic, via Claude desktop app; user instructed and authorised each step): committed the verified notebook13 capsule checkpoint; ran sealed TRAIN-only diagnostics trial116 (label reconstruction) and trial117 (frozen-feature probe); ran the Windows test suite (506 then 510 OK) and the ENV-03 dependency/weight audit; resumed official Singapore collection without backfill; implemented layer3/4 encoder adaptation with 4 synthetic tests and launched one sealed paired trial; implemented McCulloch-Pitts/perceptron/sigmoid, Hebbian/Oja/competitive/delta/Hopfield labs, Nesterov momentum and a controlled one-factor MLP study on real Birmingham TRAIN/VALIDATION windows (TEST unread); wrote ETHICS_AND_DEPLOYMENT_LIMITS.md and notebook14. All code, docs and explanations are AI-generated; synthetic test fixtures are distinguished from real-data results. Student independent contribution and mastery are NOT assessed by this work.
+
+
+16Nov2026 evening (Claude): post-hoc statistics, code tours, deck v003, citation check and security/repo checks; AI-generated, student understanding not assessed.

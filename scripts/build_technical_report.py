@@ -10,8 +10,8 @@ from xml.sax.saxutils import escape
 import subprocess,sys
 
 ROOT=Path(__file__).resolve().parents[1]
-PROJECT=ROOT/'reports/technical_report_v003'
-OUT=ROOT/'output/pdf/smart_parking_technical_report_v003.pdf'
+PROJECT=ROOT/'archive/superseded/reports/technical_report_v003'
+OUT=ROOT/'archive/superseded/reports/output_pdf/smart_parking_technical_report_v003.pdf'
 E=ROOT/'experiments/evidence/HEARTBEAT-20261025T161532Z'
 
 

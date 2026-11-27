@@ -10,7 +10,7 @@
 | Fresh actual app fusion check | Same 720 development labels: Faster flags both wrong empty answers for review; Mask flags one | Faster 0 wrong /88 empty answers, Mask 1 wrong /88; both16uncertain and10false-occupied; supplied geometry, known cameras, no final/live guarantee. models/pklot_fresh_fusion_baseline.json |
 | Expanded candidate occupancy head | Trained on10,104labels;validation errors46->12/2028;final errors8->4/336 | Final replacement gate FAILED:rainy-view correct-vacancy retention13/14<95%;all3finalgroups consumed,original app retained. Candidate combined final has0wrongempty/0wrongoccupied with8or9review;known cameras/supplied geometry only. docs/OCCUPANCY_FINAL_GUIDE.md |
 | Vehicle detection | Real pretrained Faster R-CNN/ResNet50 inference works | Real image/video plus75/75matches of one labelled DAVIS car; repeated-frame foreground recall only, no exhaustive precision/mAP |
-| Instance masks | Real pretrained Mask R-CNN; supplied-instance UVG DEVELOPMENT comparison measured | Zero-inclusive IoU 0.342 at640 vs0.467 at960 over153eligible targets;both absolute gates fail. Oneclip/provided-label scope, no exhaustive precision or parking occupancy/final claim. UVG_DETECTOR_DEVELOPMENT.md |
+| Instance masks | Real pretrained Mask R-CNN; supplied-instance UVG DEVELOPMENT comparison measured | Zero-inclusive IoU 0.342 at640 vs0.467 at960 over153eligible targets;both absolute gates fail. Oneclip/provided-label scope, no exhaustive precision or parking occupancy/final claim. history/UVG_DETECTOR_DEVELOPMENT.md |
 | Slot mapping | Geometry validation, editor and JSON layouts implemented | Camera view must be configured correctly; same dimensions alone do not verify identity |
 | Parking-region masks | Image-only models plus conditional known-camera router | Conditional six-image finalIoU0.910 passes; two views geometry-only, one CNN0.662. Image-only limitations remain; final groups consumed, original preview unchanged; no automatic slot-ID claim |
 | Counting and uncertainty | Tested and integrated | 40-slot sample: 35 occupied, 2 vacant, 3 uncertain; no vacancy inferred just from absence of a detection |
@@ -32,7 +32,7 @@
 This is a working development product and evidence milestone, not a claim of
 100% completion, deployment reliability or student independent competence.
 
-Beginner handout: output/pdf/smart_parking_beginner_guide.pdf (six visually checked pages). Full final report/presentation remain unfinished.
+Beginner handout: archive/superseded/reports/output_pdf/smart_parking_beginner_guide.pdf (six visually checked pages). Full final report/presentation remain unfinished.
 
 Geometric alignment is a separate development candidate: validationIoU0.866 vs geometry0.767, but per-camera/coverage gate failed. See models/registration_method_card.json. No production model change or new final-data evaluation.
 
@@ -99,7 +99,7 @@ Relocated demo:184files/about545MB,167tests,34recorded trials. Actual copied app
 ## 25 October 2026 / current technical report and successful LaTeX compilation
 
 A current 12-page technical report v003 is saved at
-output/pdf/smart_parking_technical_report_v003.pdf. It explains the Python/Jupyter
+archive/superseded/reports/output_pdf/smart_parking_technical_report_v003.pdf. It explains the Python/Jupyter
 product, methods, real-data inventory, original and later measured results,
 failed studies, qualified claims, convolution lessons, reproducibility and
 remaining acceptance work. Source IDs, licensing limits and local data/CSV/raw
@@ -421,23 +421,23 @@ The frozen issuer saved its first real batch: 1,110 forecasts issued 12:09:52.40
 
 ## 26 October 2026 / UVG development qualification
 
-UVG development source and safe BGR/unknown-mask adapter implemented;two qualification gates failed as documented.317softwaretests pass;no actual detector/mask accuracy or appintegration yet. See UVG_DEVELOPMENT_GUIDE.md.
+UVG development source and safe BGR/unknown-mask adapter implemented;two qualification gates failed as documented.317softwaretests pass;no actual detector/mask accuracy or appintegration yet. See history/UVG_DEVELOPMENT_GUIDE.md.
 
 ## 26 October 2026 / real traffic development evidence
 
-Real UVG development mask metric now measured:153eligibleprovidedtargets,zero-inclusiveIoU0.342->0.467with640->960internalresolution;Fastermatches88->102,Mask67->87. Relativegatespass,absolutegatesfail;no apppromotion/finalaccuracy.324softwaretests pass. Full scope:UVG_DETECTOR_DEVELOPMENT.md.
+Real UVG development mask metric now measured:153eligibleprovidedtargets,zero-inclusiveIoU0.342->0.467with640->960internalresolution;Fastermatches88->102,Mask67->87. Relativegatespass,absolutegatesfail;no apppromotion/finalaccuracy.324softwaretests pass. Full scope:history/UVG_DETECTOR_DEVELOPMENT.md.
 
 ## 26 October 2026 / diagnosis and archived vision lesson
 
-OutputauditexplainsfixedtruckmissasMaskRCNNtrainclassatIoU0.979;no productremap. Actualnewlesson11 sevenexecutedcells/twoPNGs/11archivedinputs;fourguardedprobespass.336softwaretests pass. No final/camera/occupancyaccuracyorstudentmasteryclaim. VISUAL_DETECTION_DIAGNOSTICS.md.
+OutputauditexplainsfixedtruckmissasMaskRCNNtrainclassatIoU0.979;no productremap. Actualnewlesson11 sevenexecutedcells/twoPNGs/11archivedinputs;fourguardedprobespass.336softwaretests pass. No final/camera/occupancyaccuracyorstudentmasteryclaim. history/VISUAL_DETECTION_DIAGNOSTICS.md.
 
 ## 26 October 2026 / native-detail crop study
 
-Native-detailcropDEVELOPMENTcandidate:139/153Fasterand113/153Maskeligiblematches;zero-inclusiveMaskIoU0.599371. RelativegainsbutMask/gap/output-volumegatesfail;originalappretained.343softwaretestsPASS;nooccupancy/exhaustiveprecision/finalclaim. UVG_NATIVE_DETAIL_GUIDE.md.
+Native-detailcropDEVELOPMENTcandidate:139/153Fasterand113/153Maskeligiblematches;zero-inclusiveMaskIoU0.599371. RelativegainsbutMask/gap/output-volumegatesfail;originalappretained.343softwaretestsPASS;nooccupancy/exhaustiveprecision/finalclaim. history/UVG_NATIVE_DETAIL_GUIDE.md.
 
 ## 26 October 2026 / mask review safety evidence
 
-Automaticmaskcontainmentsuppressionfailed(113->111eligiblematches,IoU0.599->0.590),retainedasrejectedexperiment. Inspection-onlyexportkeepsall209detectionswith53reviewrecordsandnoautomaticremoval/classremap/appintegration.355softwaretestsPASS. UVG_MASK_REVIEW_GUIDE.md.
+Automaticmaskcontainmentsuppressionfailed(113->111eligiblematches,IoU0.599->0.590),retainedasrejectedexperiment. Inspection-onlyexportkeepsall209detectionswith53reviewrecordsandnoautomaticremoval/classremap/appintegration.355softwaretestsPASS. history/UVG_MASK_REVIEW_GUIDE.md.
 
 ## 26 October: source access guard and view compatibility
 
@@ -625,7 +625,7 @@ duplicate bytes and reproducible role-constrained sampling. Fullsuite456/OK6.798
 Post-run integrity checks verify690asset hashes/460receipts,all frozen inputs and
 114unique registry IDs. Completed trial102->103;not perimage/hash/fixture. Wakeups69,
 sourceIDs63,noactivejobs;milestone100 passed,next200. Selected468-fileofflinecopy
-and all original/best/failed checkpoints preserved. See REGION_DATASET_V2_GUIDE.md,
+and all original/best/failed checkpoints preserved. See history/REGION_DATASET_V2_GUIDE.md,
 models/region_dataset_v2.json and result dataset_manifest.json. Next seal a bounded
 frozen-ResNet18/decoder experiment and DEV gates before fitting;compare original
 U-Net and conditional TRAIN-only camera template on the same30DEV images. Static
@@ -806,7 +806,7 @@ layoutsalreadyapplynormalizedW-1/H-1mapping;do notscaletwice. Existingrights/rol
 SRC-DS-021MITgrant retained;all27TESTimages/lots/views/aliasesclosed. No newACPDS
 images/labels/TESTsemanticread orregioncache/training inthismetadatareview. Proposed
 letterbox/validmask/geometry/bytealias/receipt/cache qualification in
-REGION_DATA_EXPANSION_PLAN.md isnotsealed/completed. Paddingvalidityisnotnegative
+history/REGION_DATA_EXPANSION_PLAN.md isnotsealed/completed. Paddingvalidityisnotnegative
 truthinunannotatedareas;suppliedbayunions notexhaustivefacility/occupancyGT.
 
 One due09:41:02UTC officialSGacquisition ->77snapshots;1078genuinelearnedforecasts
@@ -939,7 +939,7 @@ CCBY4.0,SRC-DS-021/MartinMarek/ACPDS MIT2021,SRC-MOD-003 local academic terms.
 
 Both diagnostic figures visually reviewed;post-scoring worst-image choice explicitly
 labelled,not representative evidence. No new nativeGUI/manual/student/offline claims.
-Guide REGION_MIXED_EXPERIMENT_GUIDE.md.
+Guide history/REGION_MIXED_EXPERIMENT_GUIDE.md.
 Next seal an eight-batch TRAIN-only source-loss/gradient-conflict diagnostic (seed178),
 then one retention-aware intervention with frozen teacher/control and unchanged gates.
 Do not tune DEV thresholds/mixture grids or open finals to erase the failure.
@@ -979,10 +979,10 @@ region_gradient_guard.py:remove opposition to PKLot gradient,cap auxiliary norm,
 explicit zero-reference policy. Known-plane/zero/invalid cases and512seed179random
 vector properties pass. Not used in training or app;no accuracy/retention guarantee.
 487softwaretests/7.177sec pass (four new geometry andfour new guard tests beyond479).
-Guide REGION_SOURCE_GRADIENT_GUIDE.md,modelscards,CSV/figure/explanation and source
+Guide history/REGION_SOURCE_GRADIENT_GUIDE.md,modelscards,CSV/figure/explanation and source
 snapshots retained. Figure visually reviewed;TRAIN-only/noncausal/hypothesis scope clear.
 
-Next proposal REGION_GRADIENT_GUARD_PLAN.md:common PKLot-control warm start andplain
+Next proposal history/REGION_GRADIENT_GUARD_PLAN.md:common PKLot-control warm start andplain
 SGD/no momentum/no decay for matched raw-versus-guarded source directions,samebatches,
 800maximum updates,source-separated validation andunchanged absolute/teacher limits.
 The proposal is not yet a sealed protocol or trained candidate. First execute a
@@ -1037,7 +1037,7 @@ driver snapshot retained. Completed scientific source/protocol hashes unchanged.
 
 Bothfigures visually reviewed;worstACPDS image selectedafter scoring,notrepresentative.
 ReusedDEV/derivedsuppliedbay masks remain limited andnotfreshfinal/occupancytruth.
-Guide REGION_GUARDED_EXPERIMENT_GUIDE.md;next proposal REGION_DETAIL_GUARDED_PLAN.md.
+Guide history/REGION_GUARDED_EXPERIMENT_GUIDE.md;next proposal history/REGION_DETAIL_GUARDED_PLAN.md.
 Test oneRGBdetailbranch under a newmatched guarded-SGD recipe,zero-output/coarseweight/
 normalization/sampler parity first;retainabsolute/teacher limits,no DEVparametergrid.
 This capacity hypothesis is unproven;earlierdetail failures stayvisible.
@@ -1093,7 +1093,7 @@ notall13freshlyrerun. Current468-fileofflineapp copy stillincludesnotebook08only
 
 Next:portable read-only lesson13capsule with explicitoriginal-projectfallback denial,
 payload/licence/hash/ZIProundtrip andactualrelocatedkernel acceptance,usingexisting
-runtime. See GUARDED_LESSON_CAPSULE_PLAN.md. Do not repeattraininggrids to erase this
+runtime. See history/GUARDED_LESSON_CAPSULE_PLAN.md. Do not repeattraininggrids to erase this
 fixedrecipe's failure. Further representation work needs a newbounded hypothesis,
 TRAIN-onlydiagnostics andfresh final/controllerqualification beforepromotion.
 
@@ -1128,7 +1128,7 @@ remainopen. Accepted468-filefullapp copy unchanged;thisis a separatelocal lesson
 501softwaretests/8.370sec pass,including6newcapsule boundary/manifest/ZIP fixtures.
 Completedprotocolrefusal andarchive/kernel/delivery/inputhash audits passwithout
 rerunningkernel/model. One trial115,not perfile/cell/probe;registry126includes11historic.
-Guide GUARDED_LESSON_CAPSULE_GUIDE.md,modelcard/pointer,source snapshots andreceipts saved.
+Guide history/GUARDED_LESSON_CAPSULE_GUIDE.md,modelcard/pointer,source snapshots andreceipts saved.
 Workedwakeups79->80,noactivejobs,milestone100livecheckpoint passed,next200.
 All sourceIDs remain63. Original/best/failedweights andfailed modeladmission gates kept.
 
@@ -1170,3 +1170,16 @@ Trial118 REGION-ENCODER-ADAPT-20261116T101716238167Z: sealed paired encoder adap
 Trial119 MLP-CONTROLLED-20261116T102002732022Z: one-factor MLP study on real Birmingham windows(TEST unread);baseline balanced acc 0.9748 vs persistence 0.9236;real effects:optimizer=sgd,learning_rate=0.2,init_scale=3,normalization=off,l2=1e-3,dropout=0.2,batch_size=16;within noise:optimizer=nesterov,learning_rate=0.01,init_scale=0.1,batch_size=256.
 Trial120 PERF-20261116T104423344985Z: CPU benchmark(PERF-01) see models/performance_benchmark.json.
 New labs: neural_basics.py,learning_rules.py,Nesterov in mlp.py,notebook14(8/8 cells executed on Windows,0 errors). ETHICS_AND_DEPLOYMENT_LIMITS.md added. Singapore snapshots 10:09Z/10:36Z,1090 in-window scores,no backfill. Windows suite 521 tests OK.
+
+
+## 2026-11-16 evening: skills-assisted checks
+- Trial118 post-hoc paired statistics (posthoc_paired_statistics.json): ACPDS +0.0345 IoU, 95% bootstrap CI [0.015,0.055], 25/35 images better, sign-flip p=0.0013; PKLot +0.126, 30/30 better. Planted-null failure control returned p=1.0. Descriptive only; does not change the failed +0.05 gate; DEV reused.
+- Viva code tours in .tours/ (12 and 10 steps, every file/line anchor checked against the files).
+- Deck archive/superseded/presentations/smart_parking_walkthrough_v003.pptx: v002 plus 4 slides (diagnostics, encoder trial, MLP study, CPU timing), updated counts and date; validate.py passed; rendered and visually checked. v002 unchanged.
+- Citation check of reports/overleaf references.bib (12 entries): all 12 matched a record (arXiv, Crossref, UCI, authors' own PKLot PDF; Amato 2017 via author repository only). 5 entries uncited (torchvision2016, amato2017deep, redmon2015yolo, kingma2013vae, lin2014coco). Fixes for the draft: cite FPN (Lin et al. 2017) and the torchvision v2 recipe for "ResNet50 FPN v2"; cite COCO for detector pretraining; cite YOLO at line 74 and the VAE paper at lines 138/351; add DOI 10.1016/j.eswa.2015.02.009 to PKLot.
+- Secret scan of tracked files: none found. Low findings left unchanged because the files are hash-sealed in completed trials: torch.load without weights_only in scripts/probe_acpds_frozen_features.py (trial117); unused import log_loss in scripts/run_mlp_controlled_study.py (trial119).
+- Repo inventory: ~39k lines own Python; no vendored code, weights or caches tracked; 255 MB tracked, 200 MB experiment evidence.
+
+## 21 Nov 2026
+- Sealed trials of 21 Nov 2026 recorded (details: docs/TRIALS_NOV21_RESULTS.md; run folders under experiments/results/): CC-ROUND2-20261119T181312Z (persistence MAE 4.493 vs ridge 4.814, KEEP_CHAMPION), T1 GAN, T2 activations, T3 optimisers/augmentation, T4 occupancy evaluation (acc 0.961 on 360 reused DEV crops), T5 robustness (blur 0.828, occlusion 0.894, NOT_ROBUST_ON_DEV), T6 Transformer (MAE 50.8 vs persistence 40.2 slots, not better), T7 toy RBM, T8 detection mAP@0.5 (Faster R-CNN 0.870 vs RetinaNet 0.389, reused DEV, one clip). Recorded runs total 130.
+- Implemented and run: GAN, Transformer forecaster, RBM, RetinaNet benchmark, activation/optimiser/augmentation trials, robustness test. All are development-scope; no live app model changed.

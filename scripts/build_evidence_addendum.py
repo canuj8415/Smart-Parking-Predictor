@@ -5,7 +5,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 ROOT=Path(__file__).resolve().parents[1]
 PROJECT=ROOT/'reports/evidence_addendum_20261027'
-PDF=ROOT/'output/pdf/smart_parking_evidence_addendum_20261027.pdf'
+PDF=ROOT/'archive/superseded/reports/output_pdf/smart_parking_evidence_addendum_20261027.pdf'
 
 
 def sha(p):

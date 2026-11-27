@@ -2,7 +2,7 @@
 import csv,json,sys,tempfile,unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))
-from smart_parking.demo_assets import load_demo_assets,select_training_demo
+from smart_parking.demo_assets import load_demo_assets,random_training_demo,select_training_demo
 from smart_parking.provenance import digest
 
 
@@ -35,3 +35,11 @@ class DemoAssetTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'training example'):load_demo_assets(self.root)
         path.write_text(json.dumps(dict(record,image='../outside.jpg')))
         with self.assertRaisesRegex(ValueError,'outside project'):load_demo_assets(self.root)
+
+    def test_random_demo_is_train_only_and_avoids_the_previous_frame(self):
+        (self.root/'second.jpg').write_bytes(b'second synthetic frame')
+        with (self.root/'data/manifests/pklot_frames.csv').open('a',newline='') as f:
+            csv.DictWriter(f,fieldnames=list(self.row)).writerow(dict(self.row,image='second.jpg',image_sha256=digest(self.root/'second.jpg')))
+        seen={random_training_demo(self.root,avoid='training.jpg')[0]['image'] for _ in range(10)}
+        self.assertEqual(seen,{'second.jpg'})
+        self.assertNotIn('unopened-final.jpg',{random_training_demo(self.root)[0]['image'] for _ in range(20)})

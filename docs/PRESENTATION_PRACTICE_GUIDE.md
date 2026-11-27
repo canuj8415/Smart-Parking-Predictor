@@ -1,6 +1,6 @@
 # Practising the Smart Parking walkthrough
 
-Open `reports/presentations/smart_parking_walkthrough_v002.pptx`. It has 14 slides
+Open `archive/superseded/presentations/smart_parking_walkthrough_v002.pptx`. It has 14 slides
 and speaker notes. The route below aims for about 8–10 minutes; this is a practice
 plan, not a measured rehearsal. The slides describe a development build as of
 25 October 2026. Later model or live-feed results may differ.

@@ -1,0 +1,62 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[x=0.02cm,y=-0.02cm,font=\sffamily\scriptsize,>={Stealth[length=2mm]}]
+\draw[blue!60!black,dashed,rounded corners=4pt,fill=white] (20,48) rectangle (1180,228); \node[anchor=west,blue!60!black,font=\sffamily\small\bfseries] at (34,65) {A  Image pipeline: occupancy from a parking image};
+\draw[green!45!black,dashed,rounded corners=4pt,fill=white] (20,245) rectangle (1180,430); \node[anchor=west,green!45!black,font=\sffamily\small\bfseries] at (34,262) {B  Live / historical forecasting};
+\draw[orange!60!black,dashed,rounded corners=4pt,fill=white] (20,443) rectangle (1180,553); \node[anchor=west,orange!60!black,font=\sffamily\small\bfseries] at (34,460) {C  Tkinter desktop app (app.py: ParkingApp, 7 tabs)};
+\draw[purple!60!black,dashed,rounded corners=4pt,fill=white] (20,566) rectangle (1180,676); \node[anchor=west,purple!60!black,font=\sffamily\small\bfseries] at (34,583) {D  Sealed-trial evaluation loop (champion vs challenger)};
+\node[draw=gray!70!black,dashed,fill=gray!15,line width=0.8pt,align=center,text width=2.70cm,minimum width=2.80cm,minimum height=1.00cm,inner sep=1pt] (img) at (110.0,105.0) {\textbf{Parking image / video}\\ (PIL / video frames)};
+\node[draw=gray!70!black,dashed,fill=gray!15,line width=0.8pt,align=center,text width=2.70cm,minimum width=2.80cm,minimum height=1.00cm,inner sep=1pt] (lay) at (110.0,175.0) {\textbf{Slot layout JSON}\\ (validated polygons)};
+\node[draw=blue!60!black,fill=blue!12,line width=0.8pt,align=center,text width=2.50cm,minimum width=2.60cm,minimum height=1.80cm,inner sep=1pt] (pre) at (280.0,140.0) {\textbf{Preprocessing}\\ RGB convert, size\\ check, to\_tensor;\\ crop\_slot +\\ normalize\_crop};
+\node[draw=blue!60!black,fill=blue!12,line width=0.8pt,align=center,text width=3.90cm,minimum width=4.00cm,minimum height=1.40cm,inner sep=1pt] (det) at (480.0,110.0) {\textbf{Detector (selectable)}\\ Faster R-CNN ResNet50-FPN v2\\ Mask R-CNN ResNet50-FPN\\ vehicle boxes / masks};
+\node[draw=blue!60!black,fill=blue!12,line width=0.8pt,align=center,text width=3.90cm,minimum width=4.00cm,minimum height=1.10cm,inner sep=1pt] (reg) at (480.0,182.5) {\textbf{Space regions / masks}\\ slot polygons, slot\_mask,\\ crop\_slot};
+\node[draw=blue!60!black,fill=blue!12,line width=0.8pt,align=center,text width=3.50cm,minimum width=3.60cm,minimum height=1.10cm,inner sep=1pt] (res) at (710.0,182.5) {\textbf{ResNet18 occupancy}\\ classifier (PKLot head)\\ P(occupied) per slot};
+\node[draw=blue!60!black,fill=blue!12,line width=0.8pt,align=center,text width=2.90cm,minimum width=3.00cm,minimum height=1.40cm,inner sep=1pt] (asg) at (915.0,140.0) {\textbf{assign\_occupancy}\\ detections + masks +\\ classifier; uncertain\\ band 0.25 - 0.75};
+\node[draw=blue!60!black,fill=blue!12,line width=0.8pt,align=center,text width=2.90cm,minimum width=3.00cm,minimum height=1.40cm,inner sep=1pt] (cnt) at (1095.0,140.0) {\textbf{Occupancy counts}\\ free / occupied /\\ uncertain + overlay,\\ export};
+\node[draw=gray!70!black,dashed,fill=gray!15,line width=0.8pt,align=center,text width=2.70cm,minimum width=2.80cm,minimum height=1.00cm,inner sep=1pt] (feed) at (110.0,315.0) {\textbf{Singapore live feed}\\ JSON (data.gov.sg)};
+\node[draw=gray!70!black,dashed,fill=gray!15,line width=0.8pt,align=center,text width=2.70cm,minimum width=2.80cm,minimum height=1.00cm,inner sep=1pt] (csv) at (110.0,385.0) {\textbf{Historical occupancy}\\ CSV (Birmingham)};
+\node[draw=green!45!black,fill=green!15,line width=0.8pt,align=center,text width=2.70cm,minimum width=2.80cm,minimum height=1.20cm,inner sep=1pt] (col) at (285.0,320.0) {\textbf{15-min collector}\\ overnight\_collection,\\ parse\_feed; immutable\\ snapshots + receipts};
+\node[draw=green!45!black,fill=green!15,line width=0.8pt,align=center,text width=2.70cm,minimum width=2.80cm,minimum height=1.00cm,inner sep=1pt] (win) at (285.0,385.0) {\textbf{Causal windows}\\ build\_windows (6 steps)};
+\node[draw=green!45!black,fill=green!15,line width=0.8pt,align=center,text width=3.30cm,minimum width=3.40cm,minimum height=0.80cm,inner sep=1pt] (chp) at (485.0,288.0) {\textbf{Champion: persistence}\\ (next-snapshot)};
+\node[draw=green!45!black,fill=green!15,line width=0.8pt,align=center,text width=3.30cm,minimum width=3.40cm,minimum height=0.80cm,inner sep=1pt] (chl) at (485.0,336.0) {\textbf{Challenger: residual}\\ ridge (singapore\_ridge)};
+\node[draw=green!45!black,fill=green!15,line width=0.8pt,align=center,text width=3.30cm,minimum width=3.40cm,minimum height=0.88cm,inner sep=1pt] (lstm) at (485.0,388.0) {\textbf{OccupancyLSTM baseline}\\ (LSTM, 24 hidden units)};
+\node[draw=green!45!black,fill=green!15,line width=0.8pt,align=center,text width=3.30cm,minimum width=3.40cm,minimum height=1.60cm,inner sep=1pt] (cmp) at (705.0,330.0) {\textbf{champion\_challenger}\\ compare: matched pairs,\\ bootstrap CI, pre-\\ registered rule};
+\node[draw=green!45!black,fill=green!15,line width=0.8pt,align=center,text width=5.70cm,minimum width=5.80cm,minimum height=1.60cm,inner sep=1pt] (fco) at (985.0,330.0) {\textbf{Availability forecast}\\ Singapore: spaces at +20-45 min (aggregate)\\ Birmingham LSTM: +30 min vs persistence};
+\node[draw=purple!60!black,fill=purple!12,line width=0.8pt,align=center,text width=3.90cm,minimum width=4.00cm,minimum height=1.12cm,inner sep=1pt] (seal) at (140.0,626.0) {\textbf{Protocol seal}\\ protocol.json: T0, recipe,\\ SHA-256 of code + data};
+\node[draw=purple!60!black,fill=purple!12,line width=0.8pt,align=center,text width=4.70cm,minimum width=4.80cm,minimum height=1.12cm,inner sep=1pt] (run) at (395.0,626.0) {\textbf{Bounded run}\\ run\_champion\_challenger\_round\\ fit $<$ T0, score each pair once};
+\node[draw=purple!60!black,fill=purple!12,line width=0.8pt,align=center,text width=2.50cm,minimum width=2.60cm,minimum height=1.12cm,inner sep=1pt] (rj) at (615.0,626.0) {\textbf{run.json}\\ decision + MAE\\ per trial};
+\node[draw=purple!60!black,fill=purple!12,line width=0.8pt,align=center,text width=4.10cm,minimum width=4.20cm,minimum height=1.12cm,inner sep=1pt] (dec) at (820.0,626.0) {\textbf{Decision}\\ promote only if rule met\\ else KEEP\_CHAMPION};
+\node[draw=purple!60!black,fill=purple!12,line width=0.8pt,align=center,text width=4.10cm,minimum width=4.20cm,minimum height=1.12cm,inner sep=1pt] (reg2) at (1065.0,626.0) {\textbf{Registry}\\ rounds.jsonl\\ append-only archive};
+\node[draw=blue!60!black,fill=blue!12,line width=0.8pt,align=center,minimum width=2.96cm,minimum height=0.8cm] at (126,503) {\textbf{Dashboard}};
+\node[draw=blue!60!black,fill=blue!12,line width=0.8pt,align=center,minimum width=2.96cm,minimum height=0.8cm] at (282,503) {\textbf{Image \& video}};
+\node[draw=blue!60!black,fill=blue!12,line width=0.8pt,align=center,minimum width=2.96cm,minimum height=0.8cm] at (438,503) {\textbf{Entrance / exit}};
+\node[draw=green!45!black,fill=green!15,line width=0.8pt,align=center,minimum width=2.96cm,minimum height=0.8cm] at (594,503) {\textbf{Availability forecast}};
+\node[draw=green!45!black,fill=green!15,line width=0.8pt,align=center,minimum width=2.96cm,minimum height=0.8cm] at (750,503) {\textbf{Live parking}};
+\node[draw=orange!60!black,fill=orange!20,line width=0.8pt,align=center,minimum width=2.96cm,minimum height=0.8cm] at (906,503) {\textbf{Convolution lab}};
+\node[draw=orange!60!black,fill=orange!20,line width=0.8pt,align=center,minimum width=2.96cm,minimum height=0.8cm] at (1062,503) {\textbf{Sources \& guide}};
+\draw[->,line width=0.8pt] (180,105) -- (215,120);
+\draw[->,line width=0.8pt] (180,175) -- (215,160);
+\draw[->,line width=0.8pt] (345,120) -- (380,110);
+\draw[->,line width=0.8pt] (345,165) -- (380,182);
+\draw[->,line width=0.8pt] (580,182) -- (620,182);
+\draw[->,line width=0.8pt] (580,110) -- (810,110) -- (810,125) -- (840,125);
+\draw[->,line width=0.8pt] (800,182) -- (820,182) -- (820,155) -- (840,155);
+\draw[->,line width=0.8pt] (990,140) -- (1020,140);
+\draw[->,line width=0.8pt] (180,315) -- (215,320);
+\draw[->,line width=0.8pt] (180,385) -- (215,385);
+\draw[->,line width=0.8pt] (355,315) -- (378,315) -- (378,288) -- (400,288);
+\draw[->,line width=0.8pt] (355,325) -- (378,325) -- (378,336) -- (400,336);
+\draw[->,line width=0.8pt] (355,385) -- (400,388);
+\draw[->,line width=0.8pt] (570,288) -- (595,288) -- (595,320) -- (620,320);
+\draw[->,line width=0.8pt] (570,336) -- (595,336) -- (595,340) -- (620,340);
+\draw[->,line width=0.8pt] (790,330) -- (840,330);
+\draw[->,line width=0.8pt] (570,396) -- (900,396) -- (900,370);
+\draw[->,dashed,line width=0.8pt] (1155,175) -- (1155,483);
+\draw[->,dashed,line width=0.8pt] (1050,370) -- (1050,483);
+\draw[->,line width=0.8pt] (240,626) -- (275,626);
+\draw[->,line width=0.8pt] (515,626) -- (550,626);
+\draw[->,line width=0.8pt] (680,626) -- (715,626);
+\draw[->,line width=0.8pt] (925,626) -- (960,626);
+\end{tikzpicture}
+\end{document}

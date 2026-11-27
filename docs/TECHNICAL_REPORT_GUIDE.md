@@ -1,6 +1,6 @@
 # Read the current technical report
 
-Open `output/pdf/smart_parking_technical_report_v003.pdf` for the 12-page technical
+Open `archive/superseded/reports/output_pdf/smart_parking_technical_report_v003.pdf` for the 12-page technical
 draft. Start with the system overview, then read data/provenance, model methods,
 measured results, live evidence, lessons, and remaining limitations. Think of the
 system as a parking attendant: camera models find cars, configured space shapes
@@ -9,7 +9,7 @@ help estimate later availability. Singapore provides separate official aggregate
 space counts; it does not mark cars in our camera pictures.
 
 `reports/technical_report_latest.json` identifies the current PDF and its checksum.
-`reports/technical_report_v003/report_inputs.json` pins 15 exact input records.
+`archive/superseded/reports/technical_report_v003/report_inputs.json` pins 15 exact input records.
 `source_manifest_snapshot.csv` in that folder preserves all 45 source entries;
 `resource_receipts_snapshot.jsonl` preserves acquisition URL, time, local path,
 licence and checksum records. Their original live registers remain under `data/`.
@@ -26,7 +26,7 @@ and dataset inventory. DAVIS selected sequence originals remain under
 to tuning. Do not treat development illustrations as new independent evidence.
 
 The delivered PDF is generated with ReportLab. The editable LaTeX counterpart
-`reports/technical_report_v003/main.tex` uses the same shared structured content
+`archive/superseded/reports/technical_report_v003/main.tex` uses the same shared structured content
 and figures and successfully compiles with the desktop editor; its preview may
 have a different layout. It is not the source engine of the delivered PDF.
 Earlier `reports/overleaf/smart_parking_draft/` is retained unchanged and also

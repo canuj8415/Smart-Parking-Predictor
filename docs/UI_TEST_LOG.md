@@ -195,7 +195,7 @@ Actual hidden app in new468-filecopy runsbothdetectors,transactional PNG/CSV/JSO
 27Oct2026 full-role audit:metadata/softwareguard work only;no nativeUI orimagepreview/newcamera/modelaccuracy acceptance. Existing468-filecopy acceptance remains separate.451softwaretests pass.
 
 
-27Oct2026 region-data qualification:three source-bound TRAIN overlay PNGs visually inspected,one per camera,polygon alignment plausible. This is a dataset sanity check,not model accuracy or new visible GUI/manual/offline acceptance.456softwaretests pass;accepted468-filecopy unchanged. See REGION_DATASET_V2_GUIDE.md and result visual_review.json.
+27Oct2026 region-data qualification:three source-bound TRAIN overlay PNGs visually inspected,one per camera,polygon alignment plausible. This is a dataset sanity check,not model accuracy or new visible GUI/manual/offline acceptance.456softwaretests pass;accepted468-filecopy unchanged. See history/REGION_DATASET_V2_GUIDE.md and result visual_review.json.
 
 
 27Oct2026 FPN study:three worst DEVELOPMENT error panels visually reviewed,source/hash/selection/legends readable. New model reduces excess area but still misses bay boundaries;UFPR04 majority template visibly misaligns. Actual notebook12 six cells/three matching inline PNGs passed read-only/file/socket controls after preserved startup interruption/local retry. No visibleGUI/manual/newmachine/physicaloffline/student acceptance;app and acceptedcopy unchanged.460softwaretests pass.
@@ -229,3 +229,10 @@ Actual hidden app in new468-filecopy runsbothdetectors,transactional PNG/CSV/JSO
 
 
 27Octportablelesson13:actualrelocatedkernel fivecells/twoPNGs,sixinputs andfivefile/network probespass;inlinePNGhashesequalalreadyreviewedimages. No newnativeGUI/browser/manual/physicaloffline/studentassessment.501softwaretests pass.
+
+
+## 17 November 2026 - guided real run (Claude via computer use, user present)
+- launch_parking.cmd -> PARK / SENSE window opened on Windows Python 3.12.
+- Image & video: Load real sample (PKLot TRAIN example) -> Analyze with fasterrcnn at threshold 0.50: Spaces 100, Occupied 68, Available 32, Uncertain 0; 34 vehicles; 2.53 s. Matches the saved 24 Oct provenance run (68/32/0, 34 detections). Demonstration on a training image, not an accuracy score.
+- Availability forecast: Original experiment, BHMBCCMKT01, Show held-out forecast: report MAE Original LSTM 121.21 vs persistence 61.14 spaces (LSTM loses; historical report).
+- Live parking: Refresh official live feed -> 2005 car parks, provider time 2026-11-17T13:29:36+08:00, age 0.6 min; raw JSON data/raw/singapore_live/20261117T053012505138Z.json with receipt. Aggregate feed, not camera accuracy.

@@ -132,7 +132,7 @@ New SRC-DS-018 is the publisher repository bermalA/open-space-parking-dataset,no
 
 ## 26 October 2026 / UVG development qualification
 
-Sourcecatalog now60records. AddedSRC-DS-019(UVGdevelopmenttrafficassets) andSRC-DOC-021(primarypublishermetadata/licensing). Exactassetreceipts andboundaries:UVG_DEVELOPMENT_GUIDE.md.
+Sourcecatalog now60records. AddedSRC-DS-019(UVGdevelopmenttrafficassets) andSRC-DOC-021(primarypublishermetadata/licensing). Exactassetreceipts andboundaries:history/UVG_DEVELOPMENT_GUIDE.md.
 
 ## 26 October 2026 / real traffic development evidence
 

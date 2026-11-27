@@ -8,7 +8,7 @@ import pdfplumber
 from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parents[1]
-PROJECT = ROOT / 'reports/technical_report_v003'
+PROJECT = ROOT / 'archive/superseded/reports/technical_report_v003'
 EVIDENCE = ROOT / 'experiments/evidence/HEARTBEAT-20261025T161532Z'
 
 
@@ -18,7 +18,7 @@ def sha(path):
 
 def main():
     build = json.loads((EVIDENCE / 'report_build.json').read_text())
-    pdf = ROOT / 'output/pdf/smart_parking_technical_report_v003.pdf'
+    pdf = ROOT / 'archive/superseded/reports/output_pdf/smart_parking_technical_report_v003.pdf'
     assert sha(pdf) == build['pdf_sha256']
     assert sha(PROJECT / 'main.tex') == build['main_tex_sha256']
     assert sha(PROJECT / 'report_content.json') == build['content_sha256']

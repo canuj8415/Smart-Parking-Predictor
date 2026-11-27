@@ -151,7 +151,7 @@ Evidence: experiments/evidence/HEARTBEAT-20261024T174432Z/live_checkpoint.json.
 
 A six-page beginner guide explains the independent camera/history/live paths,
 real data locations, learning workflow, model results and unfinished work:
-output/pdf/smart_parking_beginner_guide.pdf. All six pages rendered and visually
+archive/superseded/reports/output_pdf/smart_parking_beginner_guide.pdf. All six pages rendered and visually
 checked. This teaching handout does not replace the official final report.
 
 Counter9 completed new experiments/trials; next 100-run live milestone100.
@@ -429,7 +429,7 @@ university sources block official compliance only; no whole-project completion.
 ## 25 October 2026 / current technical report and successful LaTeX compilation
 
 A current 12-page technical report v003 is saved at
-output/pdf/smart_parking_technical_report_v003.pdf. It explains the Python/Jupyter
+archive/superseded/reports/output_pdf/smart_parking_technical_report_v003.pdf. It explains the Python/Jupyter
 product, methods, real-data inventory, original and later measured results,
 failed studies, qualified claims, convolution lessons, reproducibility and
 remaining acceptance work. Source IDs, licensing limits and local data/CSV/raw
@@ -751,15 +751,15 @@ The frozen issuer saved its first real batch: 1,110 forecasts issued 12:09:52.40
 
 ## 26 October 2026 / fresh UVG data and retained annotation failures
 
-Added publisher-qualified UVG traffic development assets (47,670,094 unchanged bytes), sealed whole HighwayDrive final reservation before any body download, and explicit safe annotation access/parser. HighwayView actual600frames/3840x2160/60fps,11109supplied observations/35tracks;all600maskCRC/headers checked. Initial RGB identity gate FAILED; separate fixed-eight-frame BGR correction146/147passes and also FAILED all-instance gate. Absent subpixel mask(frame121/track8,width0.17664px) remainsunknown;new adapter prevents false background/zero-IoU labels. Both failures/protocols/source snapshots preserved;no model inference/accuracy or production promotion. All317software tests pass. Two trials69->71,wakeups49/source60/next100-runcheckpoint100/noactivejobs. Latest53officialSingapore snapshots;2254learnedforecasts/2origins metadatahealthy, no learned target scoring. Rolling frozenpersistence46377matches/MAE5.045195spaces is a distinct cohort. Nextcollection after13:10:56UTC;learnedfinal closeduntil27October10:51UTC. Allproduction/frozen-study hashes and consumedclaims unchanged. Nextfreeze unchanged-detector positive-instance DEVELOPMENT comparison;HighwayDrivefinal unopened with no controller yet. Missinguniversitydocs/physicaloffline/manual/studentacceptance remainopen. Guide:docs/UVG_DEVELOPMENT_GUIDE.md;card:models/uvg_development_data_card.json.
+Added publisher-qualified UVG traffic development assets (47,670,094 unchanged bytes), sealed whole HighwayDrive final reservation before any body download, and explicit safe annotation access/parser. HighwayView actual600frames/3840x2160/60fps,11109supplied observations/35tracks;all600maskCRC/headers checked. Initial RGB identity gate FAILED; separate fixed-eight-frame BGR correction146/147passes and also FAILED all-instance gate. Absent subpixel mask(frame121/track8,width0.17664px) remainsunknown;new adapter prevents false background/zero-IoU labels. Both failures/protocols/source snapshots preserved;no model inference/accuracy or production promotion. All317software tests pass. Two trials69->71,wakeups49/source60/next100-runcheckpoint100/noactivejobs. Latest53officialSingapore snapshots;2254learnedforecasts/2origins metadatahealthy, no learned target scoring. Rolling frozenpersistence46377matches/MAE5.045195spaces is a distinct cohort. Nextcollection after13:10:56UTC;learnedfinal closeduntil27October10:51UTC. Allproduction/frozen-study hashes and consumedclaims unchanged. Nextfreeze unchanged-detector positive-instance DEVELOPMENT comparison;HighwayDrivefinal unopened with no controller yet. Missinguniversitydocs/physicaloffline/manual/studentacceptance remainopen. Guide:docs/history/UVG_DEVELOPMENT_GUIDE.md;card:models/uvg_development_data_card.json.
 
 ## 26 October 2026 / measured real traffic development comparison
 
-Measured both unchanged product detectors on11fixed HighwayView DEVELOPMENTframes:194suppliedcar/truckobservations(34tracks),153eligible(32tracks),41smallerexcludedfromgate,10trainobservationsoutsidescope. Default640 Faster88/153/Mask67/153;candidate960102/153and87/153. All-positive194recalls45.36->52.58percentand34.54->44.85percent. Zero-inclusive153MaskIoU0.342017->0.467224;matched-only0.781024->0.821670. Candidatepassesfrozenrelativegain/per-frame/per-class/timegates,butFAILSretainedabsolute75percent/0.5/mask-vs-fastergates;no apppromotion/finalaccess. Modeltimefactors1.373/1.647,notdeploymentFPS. Bothprotocols/code/input/weight/configbindings,seeds138,predictions/packedmasks andfailedgatesretained. Defaultexportpatherrorrepairedwithoutinference replay;interruptionpreserved. Independentartifactverificationreproduces306maskIoUs.324softwaretestspass;twoactualtrials71->73,wakeups50/source60,next100-runcheckpoint100/noactivejobs. Sourceannotationfailures/unknownsupportretained;oneoriginalabsentraster+fourresize-loss masksallbeloweligibilitygate. No exhaustiveprecision/mAP,parkingoccupancy,independentfinal/camerageneralizationclaim. Latest54officialSGsnapshots/3385learnedforecasts/3originsmetadatahealthy;no learnedtargetmetrics. Rollingpersistence47560matches,MAE5.095774spaces,distinctcohort. Nextcollectionafter13:41:07UTC;learnedfinalcloseduntil27October10:51UTC. Originalmodels/frozenSGmethods/consumedclaims unchanged. Nextboundedrawclass/scoremissdiagnostic orarchivedresultslesson;noresolutiongrid. Guide:docs/UVG_DETECTOR_DEVELOPMENT.md;card:models/uvg_detector_development.json.
+Measured both unchanged product detectors on11fixed HighwayView DEVELOPMENTframes:194suppliedcar/truckobservations(34tracks),153eligible(32tracks),41smallerexcludedfromgate,10trainobservationsoutsidescope. Default640 Faster88/153/Mask67/153;candidate960102/153and87/153. All-positive194recalls45.36->52.58percentand34.54->44.85percent. Zero-inclusive153MaskIoU0.342017->0.467224;matched-only0.781024->0.821670. Candidatepassesfrozenrelativegain/per-frame/per-class/timegates,butFAILSretainedabsolute75percent/0.5/mask-vs-fastergates;no apppromotion/finalaccess. Modeltimefactors1.373/1.647,notdeploymentFPS. Bothprotocols/code/input/weight/configbindings,seeds138,predictions/packedmasks andfailedgatesretained. Defaultexportpatherrorrepairedwithoutinference replay;interruptionpreserved. Independentartifactverificationreproduces306maskIoUs.324softwaretestspass;twoactualtrials71->73,wakeups50/source60,next100-runcheckpoint100/noactivejobs. Sourceannotationfailures/unknownsupportretained;oneoriginalabsentraster+fourresize-loss masksallbeloweligibilitygate. No exhaustiveprecision/mAP,parkingoccupancy,independentfinal/camerageneralizationclaim. Latest54officialSGsnapshots/3385learnedforecasts/3originsmetadatahealthy;no learnedtargetmetrics. Rollingpersistence47560matches,MAE5.095774spaces,distinctcohort. Nextcollectionafter13:41:07UTC;learnedfinalcloseduntil27October10:51UTC. Originalmodels/frozenSGmethods/consumedclaims unchanged. Nextboundedrawclass/scoremissdiagnostic orarchivedresultslesson;noresolutiongrid. Guide:docs/history/UVG_DETECTOR_DEVELOPMENT.md;card:models/uvg_detector_development.json.
 
 ## 26 October 2026 / class-error diagnosis and executed vision lesson
 
-Prespecifiedoutputaudit6calls/3reusedHighwayViewDEVframes(52supplied/41eligibleobservations/model)reproducesallarchived960productoutputs. Unchangedheadscore0.05/NMS0.5/top150;notrawRPN/logits. Fastereligible26matched/8lowclassscore/2localization/5unresolved;Mask24/2/1/13plus1outsideclass. Fixedframe300truck25:Fastertruckscore0.813114/IoU0.964129,Masktrain0.682491/IoU0.979144;productcorrectlyexcludestrainclassbutlosesthismisclassifiedtruck. No classremapping/thresholdchange/causalclaim. Realtrainvisible;negativeevidenceunestablished. SeparateactualJupyterlesson11executes7cells/2archivedPNG/11boundinputs,zeroerrors. Threefile/write+oneDNSprobesdenied,successfulraw/growing/finalreads0,modelcalls0;sourcecells/PNGs/checksumsunchanged. Synthetictoyexplicit;studentmastery/physicaloffline/newmachine/manualbrowserunassessed. All336softwaretestspass;initialintegritytesttempACLfailurepreservedandfixturemovedtocheckedprojectscratch. Two distincttrials73->75,wakeups51/source60/next100-runcheckpoint100/noactivejobs. Earlier960candidateabsoluteadmissionstillfails;HighwayDrivefinalunopened/noapp promotion. Latest55officialSGsnapshots/4411genuinelearnedforecasts/4originsmetadatahealthy;no learnedtargetmetrics. Rollingpersistence48715matches,MAE5.120271spaces,distinctcohort. Nextcollectionafter14:11:37UTC;frozenlearnedfinalcloseduntil27October10:51UTC. Alloriginalmodels/frozenmethods/consumedclaimsunchanged. Nextboundednative-detailtilinghypothesiswithstrictsame-cohortgatesornewparkingregion-sourcequalification. Guide:docs/VISUAL_DETECTION_DIAGNOSTICS.md;notebook:notebooks/11_visual_detection_diagnostics.ipynb.
+Prespecifiedoutputaudit6calls/3reusedHighwayViewDEVframes(52supplied/41eligibleobservations/model)reproducesallarchived960productoutputs. Unchangedheadscore0.05/NMS0.5/top150;notrawRPN/logits. Fastereligible26matched/8lowclassscore/2localization/5unresolved;Mask24/2/1/13plus1outsideclass. Fixedframe300truck25:Fastertruckscore0.813114/IoU0.964129,Masktrain0.682491/IoU0.979144;productcorrectlyexcludestrainclassbutlosesthismisclassifiedtruck. No classremapping/thresholdchange/causalclaim. Realtrainvisible;negativeevidenceunestablished. SeparateactualJupyterlesson11executes7cells/2archivedPNG/11boundinputs,zeroerrors. Threefile/write+oneDNSprobesdenied,successfulraw/growing/finalreads0,modelcalls0;sourcecells/PNGs/checksumsunchanged. Synthetictoyexplicit;studentmastery/physicaloffline/newmachine/manualbrowserunassessed. All336softwaretestspass;initialintegritytesttempACLfailurepreservedandfixturemovedtocheckedprojectscratch. Two distincttrials73->75,wakeups51/source60/next100-runcheckpoint100/noactivejobs. Earlier960candidateabsoluteadmissionstillfails;HighwayDrivefinalunopened/noapp promotion. Latest55officialSGsnapshots/4411genuinelearnedforecasts/4originsmetadatahealthy;no learnedtargetmetrics. Rollingpersistence48715matches,MAE5.120271spaces,distinctcohort. Nextcollectionafter14:11:37UTC;frozenlearnedfinalcloseduntil27October10:51UTC. Alloriginalmodels/frozenmethods/consumedclaimsunchanged. Nextboundednative-detailtilinghypothesiswithstrictsame-cohortgatesornewparkingregion-sourcequalification. Guide:docs/history/VISUAL_DETECTION_DIAGNOSTICS.md;notebook:notebooks/11_visual_detection_diagnostics.ipynb.
 
 ## Notebook-directory launch correction
 
@@ -767,11 +767,11 @@ Finalreviewfoundlesson11assumedkernelCWDwasprojectroot. Itnowfindsthenearestproj
 
 ## 26 October 2026 / native-detail crop comparison and retained admission failure
 
-Onefixednative-detailcropDEVELOPMENTcandidatecompleted88cropcallsin400.593seconds,seed141,onidentical11HighwayViewframes. Original960full-frameoutputsretained. Faster102->139/153eligible(90.85percent),Mask87->113/153(73.86percent);all194matches146/113. Zero-inclusive153MaskIoU0.467224->0.599371;paired87referenceIoU0.821670->0.823097,all87retained. Relative/per-frame/per-class/pairedmask/runtimegatespass;FAILMaskabsolute75percentrecall,5ppFastergap,and+22eligible-unassignedbudget(+44/+59). Moreoutputsnotprecision;all194unassignedgrowth+37/+59. Descriptiveposthocknowntrainbboxoverlaproadlabels6->7Faster/8->9Maskon10trainobservations,notexhaustiveFP/newaccuracy/newtrial. No classremap/thresholdchange/app/finalpromotion. Independentarchiveverificationreproduces153maskIoUs/11bit-identicalreferenceprefixes;343softwaretestspassincluding7tilecases/50seededinversefixtures. Onecompletedtrial76->77,wakeups52/source60/next100-runcheckpoint100/noactivejobs. Originalweights/media/frozenSGmethods/consumedclaimsunchanged. Latest56officialSGsnapshots/5492genuinelearnedforecasts/5originsmetadatahealthy;no learnedtargetscoring. Rollingpersistence49788matches/MAE5.138467spaces,distinctcohort. Nextcollectionafter14:42:43UTC;learnedfinalcloseduntil27October10:51UTC. Nextunassigned/semanticconflictanalysisfromsavedartifactsorfreshparking-region/negative-sourcequalification;donotrepeatcropgrids. Guide:docs/UVG_NATIVE_DETAIL_GUIDE.md;card:models/uvg_tile_development.json.
+Onefixednative-detailcropDEVELOPMENTcandidatecompleted88cropcallsin400.593seconds,seed141,onidentical11HighwayViewframes. Original960full-frameoutputsretained. Faster102->139/153eligible(90.85percent),Mask87->113/153(73.86percent);all194matches146/113. Zero-inclusive153MaskIoU0.467224->0.599371;paired87referenceIoU0.821670->0.823097,all87retained. Relative/per-frame/per-class/pairedmask/runtimegatespass;FAILMaskabsolute75percentrecall,5ppFastergap,and+22eligible-unassignedbudget(+44/+59). Moreoutputsnotprecision;all194unassignedgrowth+37/+59. Descriptiveposthocknowntrainbboxoverlaproadlabels6->7Faster/8->9Maskon10trainobservations,notexhaustiveFP/newaccuracy/newtrial. No classremap/thresholdchange/app/finalpromotion. Independentarchiveverificationreproduces153maskIoUs/11bit-identicalreferenceprefixes;343softwaretestspassincluding7tilecases/50seededinversefixtures. Onecompletedtrial76->77,wakeups52/source60/next100-runcheckpoint100/noactivejobs. Originalweights/media/frozenSGmethods/consumedclaimsunchanged. Latest56officialSGsnapshots/5492genuinelearnedforecasts/5originsmetadatahealthy;no learnedtargetscoring. Rollingpersistence49788matches/MAE5.138467spaces,distinctcohort. Nextcollectionafter14:42:43UTC;learnedfinalcloseduntil27October10:51UTC. Nextunassigned/semanticconflictanalysisfromsavedartifactsorfreshparking-region/negative-sourcequalification;donotrepeatcropgrids. Guide:docs/history/UVG_NATIVE_DETAIL_GUIDE.md;card:models/uvg_tile_development.json.
 
 ## 26 October 2026 / rejected mask suppression and inspection-only export
 
-Oneprespecifiedarchived-real-maskcomponentcandidatecompletedin0.968secondswithzeroneuralcalls. Same-classcontainment(.85mask/.8box/min16px)removed26cropadditionsfrom209totalpredictionsbutlost2correctcars:113->111/153eligibleand113->111/194all;car107->105/truck6unchanged. Zero-inclusiveMaskIoU0.599371->0.590373,paired113IoU0.811538->0.799354;preservation/qualitygatesFAIL. Frame361car18/frame600car19tightvalidoutputsreplacedbybroaderunmatchedboxes. AutomaticruleREJECTED;no threshold/classchange/appintegration/finalaccess. Derivedinspection-onlyfallbackretainsall209originalpredictions/masksunchanged,53reviewrecords/86flaggedoutputs/automaticremovals0,notnewaccuracyorconfirmedduplicates. Counterexamples/figuresandallfailedmetricsretained;153maskIoUsindependentlyrecomputed.355softwaretestspass(8automatic+4reviewcasesand25seededadjacent-maskfixtures). Onecompletedtrial77->78,wakeups53/source60/next100-runcheckpoint100/noactivejobs. Originalweights/frozenSGmethods/consumedclaimsunchanged. Latest57officialSGsnapshots/6630genuinelearnedforecasts/6originsmetadatahealthy;no learnedtargetscoring. Rollingpersistence50985matches/MAE5.137158spaces,distinctcohort. Nextcollectionafter15:13:14UTC;learnedfinalcloseduntil27October10:51UTC. Nextfreshparking-region/negative-sourcequalificationortraining-onlyPKLotregionhypothesis;stopheuristicgridsononeclip. Guide:docs/UVG_MASK_REVIEW_GUIDE.md;card:models/uvg_mask_duplicate_development.json.
+Oneprespecifiedarchived-real-maskcomponentcandidatecompletedin0.968secondswithzeroneuralcalls. Same-classcontainment(.85mask/.8box/min16px)removed26cropadditionsfrom209totalpredictionsbutlost2correctcars:113->111/153eligibleand113->111/194all;car107->105/truck6unchanged. Zero-inclusiveMaskIoU0.599371->0.590373,paired113IoU0.811538->0.799354;preservation/qualitygatesFAIL. Frame361car18/frame600car19tightvalidoutputsreplacedbybroaderunmatchedboxes. AutomaticruleREJECTED;no threshold/classchange/appintegration/finalaccess. Derivedinspection-onlyfallbackretainsall209originalpredictions/masksunchanged,53reviewrecords/86flaggedoutputs/automaticremovals0,notnewaccuracyorconfirmedduplicates. Counterexamples/figuresandallfailedmetricsretained;153maskIoUsindependentlyrecomputed.355softwaretestspass(8automatic+4reviewcasesand25seededadjacent-maskfixtures). Onecompletedtrial77->78,wakeups53/source60/next100-runcheckpoint100/noactivejobs. Originalweights/frozenSGmethods/consumedclaimsunchanged. Latest57officialSGsnapshots/6630genuinelearnedforecasts/6originsmetadatahealthy;no learnedtargetscoring. Rollingpersistence50985matches/MAE5.137158spaces,distinctcohort. Nextcollectionafter15:13:14UTC;learnedfinalcloseduntil27October10:51UTC. Nextfreshparking-region/negative-sourcequalificationortraining-onlyPKLotregionhypothesis;stopheuristicgridsononeclip. Guide:docs/history/UVG_MASK_REVIEW_GUIDE.md;card:models/uvg_mask_duplicate_development.json.
 
 ## 26 October 2026 / bounded source qualification and failed view compatibility
 
@@ -1077,7 +1077,7 @@ duplicate bytes and reproducible role-constrained sampling. Fullsuite456/OK6.798
 Post-run integrity checks verify690asset hashes/460receipts,all frozen inputs and
 114unique registry IDs. Completed trial102->103;not perimage/hash/fixture. Wakeups69,
 sourceIDs63,noactivejobs;milestone100 passed,next200. Selected468-fileofflinecopy
-and all original/best/failed checkpoints preserved. See REGION_DATASET_V2_GUIDE.md,
+and all original/best/failed checkpoints preserved. See history/REGION_DATASET_V2_GUIDE.md,
 models/region_dataset_v2.json and result dataset_manifest.json. Next seal a bounded
 frozen-ResNet18/decoder experiment and DEV gates before fitting;compare original
 U-Net and conditional TRAIN-only camera template on the same30DEV images. Static
@@ -1258,7 +1258,7 @@ layoutsalreadyapplynormalizedW-1/H-1mapping;do notscaletwice. Existingrights/rol
 SRC-DS-021MITgrant retained;all27TESTimages/lots/views/aliasesclosed. No newACPDS
 images/labels/TESTsemanticread orregioncache/training inthismetadatareview. Proposed
 letterbox/validmask/geometry/bytealias/receipt/cache qualification in
-REGION_DATA_EXPANSION_PLAN.md isnotsealed/completed. Paddingvalidityisnotnegative
+history/REGION_DATA_EXPANSION_PLAN.md isnotsealed/completed. Paddingvalidityisnotnegative
 truthinunannotatedareas;suppliedbayunions notexhaustivefacility/occupancyGT.
 
 One due09:41:02UTC officialSGacquisition ->77snapshots;1078genuinelearnedforecasts
@@ -1391,7 +1391,7 @@ CCBY4.0,SRC-DS-021/MartinMarek/ACPDS MIT2021,SRC-MOD-003 local academic terms.
 
 Both diagnostic figures visually reviewed;post-scoring worst-image choice explicitly
 labelled,not representative evidence. No new nativeGUI/manual/student/offline claims.
-Guide REGION_MIXED_EXPERIMENT_GUIDE.md.
+Guide history/REGION_MIXED_EXPERIMENT_GUIDE.md.
 Next seal an eight-batch TRAIN-only source-loss/gradient-conflict diagnostic (seed178),
 then one retention-aware intervention with frozen teacher/control and unchanged gates.
 Do not tune DEV thresholds/mixture grids or open finals to erase the failure.
@@ -1433,10 +1433,10 @@ region_gradient_guard.py:remove opposition to PKLot gradient,cap auxiliary norm,
 explicit zero-reference policy. Known-plane/zero/invalid cases and512seed179random
 vector properties pass. Not used in training or app;no accuracy/retention guarantee.
 487softwaretests/7.177sec pass (four new geometry andfour new guard tests beyond479).
-Guide REGION_SOURCE_GRADIENT_GUIDE.md,modelscards,CSV/figure/explanation and source
+Guide history/REGION_SOURCE_GRADIENT_GUIDE.md,modelscards,CSV/figure/explanation and source
 snapshots retained. Figure visually reviewed;TRAIN-only/noncausal/hypothesis scope clear.
 
-Next proposal REGION_GRADIENT_GUARD_PLAN.md:common PKLot-control warm start andplain
+Next proposal history/REGION_GRADIENT_GUARD_PLAN.md:common PKLot-control warm start andplain
 SGD/no momentum/no decay for matched raw-versus-guarded source directions,samebatches,
 800maximum updates,source-separated validation andunchanged absolute/teacher limits.
 The proposal is not yet a sealed protocol or trained candidate. First execute a
@@ -1493,7 +1493,7 @@ driver snapshot retained. Completed scientific source/protocol hashes unchanged.
 
 Bothfigures visually reviewed;worstACPDS image selectedafter scoring,notrepresentative.
 ReusedDEV/derivedsuppliedbay masks remain limited andnotfreshfinal/occupancytruth.
-Guide REGION_GUARDED_EXPERIMENT_GUIDE.md;next proposal REGION_DETAIL_GUARDED_PLAN.md.
+Guide history/REGION_GUARDED_EXPERIMENT_GUIDE.md;next proposal history/REGION_DETAIL_GUARDED_PLAN.md.
 Test oneRGBdetailbranch under a newmatched guarded-SGD recipe,zero-output/coarseweight/
 normalization/sampler parity first;retainabsolute/teacher limits,no DEVparametergrid.
 This capacity hypothesis is unproven;earlierdetail failures stayvisible.
@@ -1551,7 +1551,7 @@ notall13freshlyrerun. Current468-fileofflineapp copy stillincludesnotebook08only
 
 Next:portable read-only lesson13capsule with explicitoriginal-projectfallback denial,
 payload/licence/hash/ZIProundtrip andactualrelocatedkernel acceptance,usingexisting
-runtime. See GUARDED_LESSON_CAPSULE_PLAN.md. Do not repeattraininggrids to erase this
+runtime. See history/GUARDED_LESSON_CAPSULE_PLAN.md. Do not repeattraininggrids to erase this
 fixedrecipe's failure. Further representation work needs a newbounded hypothesis,
 TRAIN-onlydiagnostics andfresh final/controllerqualification beforepromotion.
 
@@ -1588,7 +1588,7 @@ remainopen. Accepted468-filefullapp copy unchanged;thisis a separatelocal lesson
 501softwaretests/8.370sec pass,including6newcapsule boundary/manifest/ZIP fixtures.
 Completedprotocolrefusal andarchive/kernel/delivery/inputhash audits passwithout
 rerunningkernel/model. One trial115,not perfile/cell/probe;registry126includes11historic.
-Guide GUARDED_LESSON_CAPSULE_GUIDE.md,modelcard/pointer,source snapshots andreceipts saved.
+Guide history/GUARDED_LESSON_CAPSULE_GUIDE.md,modelcard/pointer,source snapshots andreceipts saved.
 Workedwakeups79->80,noactivejobs,milestone100livecheckpoint passed,next200.
 All sourceIDs remain63. Original/best/failedweights andfailed modeladmission gates kept.
 
@@ -1633,3 +1633,25 @@ Trial118 REGION-ENCODER-ADAPT-20261116T101716238167Z: sealed paired encoder adap
 Trial119 MLP-CONTROLLED-20261116T102002732022Z: one-factor MLP study on real Birmingham windows(TEST unread);baseline balanced acc 0.9748 vs persistence 0.9236;real effects:optimizer=sgd,learning_rate=0.2,init_scale=3,normalization=off,l2=1e-3,dropout=0.2,batch_size=16;within noise:optimizer=nesterov,learning_rate=0.01,init_scale=0.1,batch_size=256.
 Trial120 PERF-20261116T104423344985Z: CPU benchmark(PERF-01) see models/performance_benchmark.json.
 New labs: neural_basics.py,learning_rules.py,Nesterov in mlp.py,notebook14(8/8 cells executed on Windows,0 errors). ETHICS_AND_DEPLOYMENT_LIMITS.md added. Singapore snapshots 10:09Z/10:36Z,1090 in-window scores,no backfill. Windows suite 521 tests OK.
+
+
+## 2026-11-16 evening: skills-assisted checks
+- Trial118 post-hoc paired statistics (posthoc_paired_statistics.json): ACPDS +0.0345 IoU, 95% bootstrap CI [0.015,0.055], 25/35 images better, sign-flip p=0.0013; PKLot +0.126, 30/30 better. Planted-null failure control returned p=1.0. Descriptive only; does not change the failed +0.05 gate; DEV reused.
+- Viva code tours in .tours/ (12 and 10 steps, every file/line anchor checked against the files).
+- Deck archive/superseded/presentations/smart_parking_walkthrough_v003.pptx: v002 plus 4 slides (diagnostics, encoder trial, MLP study, CPU timing), updated counts and date; validate.py passed; rendered and visually checked. v002 unchanged.
+- Citation check of reports/overleaf references.bib (12 entries): all 12 matched a record (arXiv, Crossref, UCI, authors' own PKLot PDF; Amato 2017 via author repository only). 5 entries uncited (torchvision2016, amato2017deep, redmon2015yolo, kingma2013vae, lin2014coco). Fixes for the draft: cite FPN (Lin et al. 2017) and the torchvision v2 recipe for "ResNet50 FPN v2"; cite COCO for detector pretraining; cite YOLO at line 74 and the VAE paper at lines 138/351; add DOI 10.1016/j.eswa.2015.02.009 to PKLot.
+- Secret scan of tracked files: none found. Low findings left unchanged because the files are hash-sealed in completed trials: torch.load without weights_only in scripts/probe_acpds_frozen_features.py (trial117); unused import log_loss in scripts/run_mlp_controlled_study.py (trial119).
+- Repo inventory: ~39k lines own Python; no vendored code, weights or caches tracked; 255 MB tracked, 200 MB experiment evidence.
+
+## 2026-11-19 — round 1 CC-ROUND1-20261117T064118Z completed with no evaluation data
+
+- The scheduled check ran `scripts/run_champion_challenger_round.py --run CC-ROUND1-20261117T064118Z` after the earliest-run time. The fresh collection (`archive/superseded/launchers/RUN_ROUND1_COLLECTION.cmd`) had never run: no `experiments/evidence/CC-ROUND1/collections/status.json`, newest feed row 2026-11-17T05:30Z (before the seal).
+- The runner did not refuse; it scored **0 pairs** (59,398 training pairs fitted) and wrote `run.json` with `KEEP_CHAMPION` ("no scored pairs").
+- Meaning: a procedural KEEP under the pre-registered rule (min 24 h, 10,000 pairs, 200 car parks all failed). It is **not** evidence that ridge is worse or better; no persistence or ridge MAE exists for this round. Aggregate Singapore counts only; not camera accuracy.
+- Persistence stays live; challenger archived; round consumed and must not be re-run. Round 2 needs collection verified running first, then a new seal; the runner should be made to refuse on 0 pairs (code change, new hash, new seal).
+
+## 21 Nov 2026
+- Sealed trials of 21 Nov 2026 recorded (details: docs/TRIALS_NOV21_RESULTS.md; run folders under experiments/results/): CC-ROUND2-20261119T181312Z (persistence MAE 4.493 vs ridge 4.814, KEEP_CHAMPION), T1 GAN, T2 activations, T3 optimisers/augmentation, T4 occupancy evaluation (acc 0.961 on 360 reused DEV crops), T5 robustness (blur 0.828, occlusion 0.894, NOT_ROBUST_ON_DEV), T6 Transformer (MAE 50.8 vs persistence 40.2 slots, not better), T7 toy RBM, T8 detection mAP@0.5 (Faster R-CNN 0.870 vs RetinaNet 0.389, reused DEV, one clip). Recorded runs total 130.
+- Verdicts are under each trial's own pre-set rule; DEV data was reused for T4, T5, T8, so these are not independent held-out evidence. Test suite re-run after the documentation update: scripts/run_project_tests.py (result recorded in the session report).
+
+Final verification 2026-11-21: `python scriptsun_project_tests.py` -> Ran 563 tests, OK. App smoke at 1366x768 and 1100x700: all 10 tabs render.

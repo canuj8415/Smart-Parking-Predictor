@@ -59,7 +59,7 @@ GateCounter is an independently implemented geometric association/counting metho
 Forecast timing metadata is additive and does not alter the model architecture/features/targets or checkpoints. FORECAST-TIMING-20261024T234223029035Z verifies exact old development fields and frozen score joins. Original model cards retain their historical code hashes; models/forecast_timing_audit.json records the new audit separately.
 
 
-27Oct2026 REGION-DATA-V2-20261027T054847435415Z adds qualified200TRAIN/30DEV bay-footprint data with full archive opaque-byte alias checks and460source receipts. No neural calls/training/new checkpoint or app promotion;original and best/failed weights unchanged. manifest SHA256 640dee731bd7d070fda114a86b534c9d646e3fc05e56431e910d7be938cffc9b. See REGION_DATASET_V2_GUIDE.md.
+27Oct2026 REGION-DATA-V2-20261027T054847435415Z adds qualified200TRAIN/30DEV bay-footprint data with full archive opaque-byte alias checks and460source receipts. No neural calls/training/new checkpoint or app promotion;original and best/failed weights unchanged. manifest SHA256 640dee731bd7d070fda114a86b534c9d646e3fc05e56431e910d7be938cffc9b. See history/REGION_DATASET_V2_GUIDE.md.
 
 
 27Oct2026 REGION-FPN-V1-20261027T061402381508Z:SRC-DS-001/SRC-MOD-003,frozenImageNetResNet18/allBN plus32channeldecoder,seed169,200TRAIN/30DEV,epoch7of8. CandidateSHA bee3fa7dbcdf68321adbb73c9706c684104de61926fef3d2f323ec0f03af556a. Originalweights unchanged;foursealedadmissiongatesFAILED despite pairedDEVgain;noapp/finalpromotion. Feature/protocol/split/code/config hashes and failed checkpoint preserved. GuideREGION_FPN_EXPERIMENT_GUIDE.md.
@@ -147,7 +147,7 @@ CCBY4.0,SRC-DS-021/MartinMarek/ACPDS MIT2021,SRC-MOD-003 local academic terms.
 
 Both diagnostic figures visually reviewed;post-scoring worst-image choice explicitly
 labelled,not representative evidence. No new nativeGUI/manual/student/offline claims.
-Guide REGION_MIXED_EXPERIMENT_GUIDE.md.
+Guide history/REGION_MIXED_EXPERIMENT_GUIDE.md.
 Next seal an eight-batch TRAIN-only source-loss/gradient-conflict diagnostic (seed178),
 then one retention-aware intervention with frozen teacher/control and unchanged gates.
 Do not tune DEV thresholds/mixture grids or open finals to erase the failure.
@@ -187,10 +187,10 @@ region_gradient_guard.py:remove opposition to PKLot gradient,cap auxiliary norm,
 explicit zero-reference policy. Known-plane/zero/invalid cases and512seed179random
 vector properties pass. Not used in training or app;no accuracy/retention guarantee.
 487softwaretests/7.177sec pass (four new geometry andfour new guard tests beyond479).
-Guide REGION_SOURCE_GRADIENT_GUIDE.md,modelscards,CSV/figure/explanation and source
+Guide history/REGION_SOURCE_GRADIENT_GUIDE.md,modelscards,CSV/figure/explanation and source
 snapshots retained. Figure visually reviewed;TRAIN-only/noncausal/hypothesis scope clear.
 
-Next proposal REGION_GRADIENT_GUARD_PLAN.md:common PKLot-control warm start andplain
+Next proposal history/REGION_GRADIENT_GUARD_PLAN.md:common PKLot-control warm start andplain
 SGD/no momentum/no decay for matched raw-versus-guarded source directions,samebatches,
 800maximum updates,source-separated validation andunchanged absolute/teacher limits.
 The proposal is not yet a sealed protocol or trained candidate. First execute a
@@ -245,7 +245,7 @@ driver snapshot retained. Completed scientific source/protocol hashes unchanged.
 
 Bothfigures visually reviewed;worstACPDS image selectedafter scoring,notrepresentative.
 ReusedDEV/derivedsuppliedbay masks remain limited andnotfreshfinal/occupancytruth.
-Guide REGION_GUARDED_EXPERIMENT_GUIDE.md;next proposal REGION_DETAIL_GUARDED_PLAN.md.
+Guide history/REGION_GUARDED_EXPERIMENT_GUIDE.md;next proposal history/REGION_DETAIL_GUARDED_PLAN.md.
 Test oneRGBdetailbranch under a newmatched guarded-SGD recipe,zero-output/coarseweight/
 normalization/sampler parity first;retainabsolute/teacher limits,no DEVparametergrid.
 This capacity hypothesis is unproven;earlierdetail failures stayvisible.
@@ -301,7 +301,7 @@ notall13freshlyrerun. Current468-fileofflineapp copy stillincludesnotebook08only
 
 Next:portable read-only lesson13capsule with explicitoriginal-projectfallback denial,
 payload/licence/hash/ZIProundtrip andactualrelocatedkernel acceptance,usingexisting
-runtime. See GUARDED_LESSON_CAPSULE_PLAN.md. Do not repeattraininggrids to erase this
+runtime. See history/GUARDED_LESSON_CAPSULE_PLAN.md. Do not repeattraininggrids to erase this
 fixedrecipe's failure. Further representation work needs a newbounded hypothesis,
 TRAIN-onlydiagnostics andfresh final/controllerqualification beforepromotion.
 
@@ -336,7 +336,7 @@ remainopen. Accepted468-filefullapp copy unchanged;thisis a separatelocal lesson
 501softwaretests/8.370sec pass,including6newcapsule boundary/manifest/ZIP fixtures.
 Completedprotocolrefusal andarchive/kernel/delivery/inputhash audits passwithout
 rerunningkernel/model. One trial115,not perfile/cell/probe;registry126includes11historic.
-Guide GUARDED_LESSON_CAPSULE_GUIDE.md,modelcard/pointer,source snapshots andreceipts saved.
+Guide history/GUARDED_LESSON_CAPSULE_GUIDE.md,modelcard/pointer,source snapshots andreceipts saved.
 Workedwakeups79->80,noactivejobs,milestone100livecheckpoint passed,next200.
 All sourceIDs remain63. Original/best/failedweights andfailed modeladmission gates kept.
 
@@ -366,3 +366,6 @@ Trial117 ACPDS-FEATURE-PROBE-20261116T094551398633Z fit four unsaved linear prob
 
 ## 2026-11-16 New research weights(not promoted)
 REGION-ENCODER-ADAPT-20261116T101716238167Z candidate/control checkpoints under models/checkpoints/region_encoder_adapt/ (candidate includes adapted ResNet18 layer3/4 derived from SRC-MOD-003 ImageNet weights;same no-redistribution terms). MLP baseline seed0 checkpoint experiments/results/MLP-CONTROLLED-20261116T102002732022Z/baseline_seed0_mlp.npz. App model unchanged.
+
+## 21 Nov 2026
+No live model change. RetinaNet SRC-MOD-004 was used for the T8 benchmark only (T8-DETECTION-MAP-20261121T054939548925Z); it is COCO-pretrained, not fine-tuned, not promoted, and not part of the app. T1 GAN generator (gan_generator.pt) and the T6/T7 weights are research artefacts in their run folders, not promoted. Application models unchanged.

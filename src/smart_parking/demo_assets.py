@@ -28,6 +28,20 @@ def select_training_demo(root=ROOT):
         selection='First training row for ufpr05 if available, otherwise first training row; no outcome-based selection')
 
 
+def random_training_demo(root=ROOT,avoid=None,rng=None):
+    """A random TRAIN-split PKLot frame with its bay layout (never validation/test), different from `avoid` when possible."""
+    import random
+    root=Path(root)
+    with (root/'data/manifests/pklot_frames.csv').open(encoding='utf-8-sig',newline='') as stream:
+        rows=[r for r in csv.DictReader(stream) if r['split']=='train']
+    rows=[r for r in rows if inside(root,r['image']).exists() and inside(root,r['layout_path']).exists()]
+    if not rows:raise ValueError('No training example available for demonstration')
+    pool=[r for r in rows if r['image']!=avoid] or rows
+    row=(rng or random).choice(pool);image=inside(root,row['image']);layout=inside(root,row['layout_path'])
+    if digest(image)!=row['image_sha256']:raise ValueError('Original training image checksum changed')
+    return dict(split='train',camera_id=row['camera_id'],capture_date=row['date'],image=row['image'],layout=row['layout_path']),image,layout
+
+
 def load_demo_assets(root=ROOT):
     root=Path(root);config=root/'configs/demo_sample.json'
     record=json.loads(config.read_text(encoding='utf-8')) if config.exists() else select_training_demo(root)

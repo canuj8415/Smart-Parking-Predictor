@@ -9,7 +9,7 @@ from reportlab.lib.enums import TA_LEFT
 from reportlab.lib.pagesizes import A4
 
 ROOT=Path(__file__).resolve().parents[1]
-OUT=ROOT/'output/pdf/smart_parking_beginner_guide.pdf'
+OUT=ROOT/'archive/superseded/reports/output_pdf/smart_parking_beginner_guide.pdf'
 OUT.parent.mkdir(parents=True,exist_ok=True)
 styles=getSampleStyleSheet()
 styles.add(ParagraphStyle(name='BodyGuide',fontName='Helvetica',fontSize=11,leading=16,spaceAfter=11,textColor=colors.HexColor('#213047')))

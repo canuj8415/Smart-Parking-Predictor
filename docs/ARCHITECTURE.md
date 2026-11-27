@@ -1,8 +1,6 @@
-# Target architecture — design only
+# Architecture (implemented)
 
-**Implementation update:** Python/Jupyter is active. The dataset preparation module and audit notebook exist; all model/application boxes remain targets. Python PyTorch replaces the original native-runtime proposal. No model has been trained.
-
-The diagrams describe the target application. Supporting data preparation is implemented; model choices still await the university audit and model smoke tests.
+All boxes below are implemented in Python/PyTorch (`src/smart_parking/`) and run in the desktop app (`run_app.py`). Measured results and their limits are in `reports/tables/verified_metrics.csv`, `docs/OCCUPANCY_CONFUSION.md` and `docs/BRIEF_COVERAGE_MATRIX.md`. Python replaces the brief's C/C++/Java (owner decision, recorded deviation).
 
 ## 1. System architecture
 
